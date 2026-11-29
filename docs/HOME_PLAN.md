@@ -17,3 +17,4 @@ and the shopping list; Daily Dashboard shows tonight's dinner from `GET /api/das
 ## Tasks
 
 Filed as GitHub issues on 2026-11-29 (#7 to #10): [open issues](https://github.com/shawn-learn/meal-planner/issues). Issues labelled `needs-shawn` are waiting on Shawn. Moving this repo's other TODO lists into issues is #6.
+Filed as GitHub issues on 2026-11-29 (#7 to #10): [open issues](https://github.com/shawn-learn/meal-planner/issues). Issues labelled `needs-shawn` are waiting on Shawn.

@@ -110,6 +110,11 @@ summary for Daily Dashboard's Meals card. Interactive docs at `/docs`.
 - `plugin/` is a Claude plugin (MCP server + skill).
 - State lives in `data/planner.db` (SQLite). It is git-ignored.
 
+## Tasks and bugs
+
+Planned work, bugs and ideas are tracked in [GitHub Issues](https://github.com/shawn-learn/meal-planner/issues),
+not in the repo. Issues labelled `needs-shawn` are waiting on Shawn.
+
 ## Checks
 
 ```sh
